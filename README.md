@@ -32,13 +32,14 @@ November 29 – December 3, 2026
 
 | Time | Activity | Duration |
 |---|---|---:|
-| 8:00 – 8:45 | Session 1 | 45 min |
-| 8:45 – 8:55 | Short Break | 10 min |
-| 8:55 – 9:40 | Session 2 | 45 min |
-| 9:40 – 9:50 | Short Break | 10 min |
-| 9:50 – 10:35 | Session 3 | 45 min |
-| **10:35 – 11:20** | **Main Break** | **45 min** |
-| 11:20 – 12:00 | Session 4 | 40 min |
+| 8:30 – 9:25 | Session 1 | 55 min |
+| 9:25 – 9:35 | Short Break | 10 min |
+| 9:35 – 10:30 | Session 2 | 55 min |
+| **10:30 – 11:00** | **Main Break** | **30 min** |
+| 11:00 – 11:40 | Session 3 | 40 min |
+| 11:40 – 11:50 | Short Break | 10 min |
+| 11:50 – 12:30 | Session 4 | 40 min |
+
 
 
 ---
