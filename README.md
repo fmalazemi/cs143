@@ -1,4 +1,5 @@
 **Kuwait University - Computer Science Department**
+**Instructor**: Dr. Fawaz Alazemi
 
 ## 🚀 Quick Links
 
