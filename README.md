@@ -1,7 +1,5 @@
 ## Cisco Certified Network Associate
 
-Professional Training Course
-
 **Ministry of Electricity – Kuwait**
 
 **Instructor: Dr. Fawaz Alazemi**
