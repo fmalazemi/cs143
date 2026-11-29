@@ -24,6 +24,11 @@ November 29 – December 3, 2026
 | University | Kuwait University |
 
 ---
+## 🚀 Quick Links
+
+[Slides](https://drive.google.com/drive/folders/1T7V-9fsRP8H1cVbehG2ggy8J3TaeOvPJ?usp=sharing)
+
+---
 
 # Daily Schedule
 
@@ -36,11 +41,6 @@ November 29 – December 3, 2026
 | 9:50 – 10:35 | Session 3 | 45 min |
 | **10:35 – 11:20** | **Main Break** | **45 min** |
 | 11:20 – 12:00 | Session 4 | 40 min |
-
-
-## 🚀 Quick Links
-
-[Slides](https://drive.google.com/drive/folders/1T7V-9fsRP8H1cVbehG2ggy8J3TaeOvPJ?usp=sharing)
 
 
 ---
