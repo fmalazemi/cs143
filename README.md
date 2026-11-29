@@ -1,6 +1,42 @@
-**Kuwait University - Computer Science Department**
+## Cisco Certified Network Associate
 
-**Instructor**: Dr. Fawaz Alazemi
+Professional Training Course
+
+**Ministry of Electricity – Kuwait**
+
+**Instructor: Dr. Fawaz Alazemi**
+
+November 29 – December 3, 2026
+
+---
+
+# Course Information
+
+| Item | Details |
+|---|---|
+| Instructor | Dr. Fawaz Alazemi |
+| Participants | Ministry of Electricity |
+| Duration | 5 days |
+| Date | November 29 – December 3, 2026 |
+| Time | 8:00 AM – 12:00 PM |
+| Location | Lab 54 (Ground Floor) |
+| Building | College of Science, South Building |
+| University | Kuwait University |
+
+---
+
+# Daily Schedule
+
+| Time | Activity | Duration |
+|---|---|---:|
+| 8:00 – 8:45 | Session 1 | 45 min |
+| 8:45 – 8:55 | Short Break | 10 min |
+| 8:55 – 9:40 | Session 2 | 45 min |
+| 9:40 – 9:50 | Short Break | 10 min |
+| 9:50 – 10:35 | Session 3 | 45 min |
+| **10:35 – 11:20** | **Main Break** | **45 min** |
+| 11:20 – 12:00 | Session 4 | 40 min |
+
 
 ## 🚀 Quick Links
 
