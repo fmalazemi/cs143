@@ -15,6 +15,7 @@
 | [Layer 1 Lab](https://claude.ai/artifact/5wcgDqqdNvyAF1Zk5b49px) | 
 | [Layer 2 Lab](https://claude.ai/artifact/UmkVNR9B4Wb3eCbqGh3MFm) | 
 | [Layer 3 Lab](https://claude.ai/artifact/WvhnmRye5d5sFKM15gF7Qf) | 
+| [IP addressing Lab](https://claude.ai/artifact/1QJB4efzZaj8m29ySnZ1B8) | 
 
 ---
 **Last Updated:** Nov 2026  
