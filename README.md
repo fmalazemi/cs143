@@ -49,6 +49,7 @@ November 29 – December 3, 2026
 | Lab | 
 |:-------:|
 | [Networking Lab (Part 1)](https://claude.ai/artifact/9GHjXuTiapRV6YS5CjSW22) |
+| [Encapsulation & decapsulation](https://claude.ai/artifact/WDArHi2ez3gQLAr5NfDC2q)|
 | [Layer 1 Lab](https://claude.ai/artifact/5wcgDqqdNvyAF1Zk5b49px) | 
 | [Layer 2 Lab](https://claude.ai/artifact/UmkVNR9B4Wb3eCbqGh3MFm) | 
 | [Layer 3 Lab](https://claude.ai/artifact/WvhnmRye5d5sFKM15gF7Qf) | 
