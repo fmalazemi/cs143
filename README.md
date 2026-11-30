@@ -61,4 +61,11 @@ November 29 – December 3, 2026
 | [inter-VLAN routing](https://claude.ai/artifact/2SFKrtTjGzhcuMf6Na9vuG)|
 
 ---
+
+## Cisco Packet Tracer Labs 
+| PKT Lab |
+|:-------:|
+| [Cisco Packet Tracer 101](cisco/introLab.pkt) |
+
+
 **Last Updated:** Nov 2026  
