@@ -57,7 +57,7 @@ November 29 – December 3, 2026
 | [Cisco IOS intro lab](https://claude.ai/artifact/WqJUwnXmtVSt1EavRc3EVP) | 
 | [Switch learn and Forward](https://claude.ai/artifact/MvcRn9Vo8wwNaLDGLKAZXk)|
 | [STP in action](https://claude.ai/artifact/1sLPx1tP4aVPffjfeYhaRd) |
-
+| [EtherChannel](https://claude.ai/artifact/AK2B1cAGkxBqcyc5WHverN) |
 
 ---
 **Last Updated:** Nov 2026  
