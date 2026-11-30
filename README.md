@@ -54,7 +54,10 @@ November 29 – December 3, 2026
 | [Layer 2 Lab](https://claude.ai/artifact/UmkVNR9B4Wb3eCbqGh3MFm) | 
 | [Layer 3 Lab](https://claude.ai/artifact/WvhnmRye5d5sFKM15gF7Qf) | 
 | [IP addressing Lab](https://claude.ai/artifact/1QJB4efzZaj8m29ySnZ1B8) | 
-| [Cisco IOS intro lab](https://claude.ai/artifact/WqJUwnXmtVSt1EavRc3EVP)
+| [Cisco IOS intro lab](https://claude.ai/artifact/WqJUwnXmtVSt1EavRc3EVP) | 
+| [Switch learn and Forward](https://claude.ai/artifact/MvcRn9Vo8wwNaLDGLKAZXk)|
+| [STP in action](https://claude.ai/artifact/1sLPx1tP4aVPffjfeYhaRd) |
+
 
 ---
 **Last Updated:** Nov 2026  
