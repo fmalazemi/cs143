@@ -67,6 +67,7 @@ November 29 – December 3, 2026
 | PKT Lab |
 |:-------:|
 | [Cisco Packet Tracer 101](cisco/introLab.pkt) |
+| [STP Lab](cisco/CCNA_STP_Lab.html) [(PDFformat)](cisco/CCNA_STP_Lab.pdf)|
 
 
 **Last Updated:** Nov 2026  
