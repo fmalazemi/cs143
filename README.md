@@ -56,6 +56,7 @@ November 29 – December 3, 2026
 | [IP addressing Lab](https://claude.ai/artifact/1QJB4efzZaj8m29ySnZ1B8) | 
 | [Cisco IOS intro lab](https://claude.ai/artifact/WqJUwnXmtVSt1EavRc3EVP) | 
 | [Switch learn and Forward](https://claude.ai/artifact/MvcRn9Vo8wwNaLDGLKAZXk)|
+| [Vlan in layer 2 Switch](cisco/VLAN_Layer2_Switch_Tutorial.html) (Example [Solution](cisco/VLAN_Layer2_Switch_Tutorial_Solution.pdf))|
 | [STP in action](https://claude.ai/artifact/1sLPx1tP4aVPffjfeYhaRd) |
 | [STP packet tracer Lab](cisco/CCNA_STP_Lab.html) (Example [Solution](cisco/CCNA_STP_Lab_Solution.pdf))|
 | [EtherChannel](https://claude.ai/artifact/AK2B1cAGkxBqcyc5WHverN) |
