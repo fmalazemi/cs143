@@ -60,7 +60,9 @@ November 29 – December 3, 2026
 | [STP in action](https://claude.ai/artifact/1sLPx1tP4aVPffjfeYhaRd) |
 | [STP packet tracer Lab](cisco/CCNA_STP_Lab.html) (Example [Solution](cisco/CCNA_STP_Lab_Solution.pdf))|
 | [EtherChannel](https://claude.ai/artifact/AK2B1cAGkxBqcyc5WHverN) |
+| [EtherChannel Lab](cisco/etherchannel_lacp_lab.html) (Example [Solution](cisco/etherchannel_lacp_solution.pdf))|
 | [inter-VLAN routing](https://claude.ai/artifact/2SFKrtTjGzhcuMf6Na9vuG)|
+| [inter-Vlan Routing Lab](cisco/inter_vlan_lab.html) (Example [Solution](inter_vlan_solution.pdf))|
 
 ---
 
