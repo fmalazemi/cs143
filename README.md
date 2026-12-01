@@ -26,6 +26,8 @@ November 29 – December 3, 2026
 
 [Slides](https://drive.google.com/drive/folders/1T7V-9fsRP8H1cVbehG2ggy8J3TaeOvPJ?usp=sharing)
 
+[Cisco IOS Command CheatSheet](cisco/ccna_cheatSheet.pdf)
+
 ---
 
 # Daily Schedule
