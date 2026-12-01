@@ -57,6 +57,7 @@ November 29 – December 3, 2026
 | [Cisco IOS intro lab](https://claude.ai/artifact/WqJUwnXmtVSt1EavRc3EVP) | 
 | [Switch learn and Forward](https://claude.ai/artifact/MvcRn9Vo8wwNaLDGLKAZXk)|
 | [STP in action](https://claude.ai/artifact/1sLPx1tP4aVPffjfeYhaRd) |
+| [STP packet tracer Lab](cisco/CCNA_STP_Lab.html)|
 | [EtherChannel](https://claude.ai/artifact/AK2B1cAGkxBqcyc5WHverN) |
 | [inter-VLAN routing](https://claude.ai/artifact/2SFKrtTjGzhcuMf6Na9vuG)|
 
@@ -67,7 +68,7 @@ November 29 – December 3, 2026
 | PKT Lab |
 |:-------:|
 | [Cisco Packet Tracer 101](cisco/introLab.pkt) |
-| [STP Lab](cisco/CCNA_STP_Lab.html)|
+
 
 
 **Last Updated:** Nov 2026  
