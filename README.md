@@ -82,7 +82,7 @@ November 29 – December 3, 2026
 | [EtherChannel Lab](cisco/etherchannel_lacp_lab.html) (Example [Solution](cisco/etherchannel_lacp_solution.pdf))|
 | [inter-Vlan Routing Lab](cisco/inter_vlan_lab.html) (Example [Solution](cisco/inter_vlan_solution.pdf))|
 | [Static Routing Lab](cisco/static_routing_tutorial.html) (Example [Solution](cisco/static_routing_solution.pdf))|
-| [Cisco Packet Tracer Lab for Dynamic Routing Protocols](cisco/dynamic_routing_tutorial.html) (Example [Solution](dynamic_routing_solution.pdf)|
+| [Cisco Packet Tracer Lab for Dynamic Routing Protocols](cisco/dynamic_routing_tutorial.html) (Example [Solution](dynamic_routing_solution.pdf))|
 
 
 
