@@ -58,18 +58,12 @@ November 29 – December 3, 2026
 | [IP addressing Lab](https://claude.ai/artifact/1QJB4efzZaj8m29ySnZ1B8) | 
 | [Cisco IOS intro lab](https://claude.ai/artifact/WqJUwnXmtVSt1EavRc3EVP) | 
 | [Switch learn and Forward](https://claude.ai/artifact/MvcRn9Vo8wwNaLDGLKAZXk)|
-| [Vlan in layer 2 Switch](cisco/VLAN_Layer2_Switch_Tutorial.html) (Example [Solution](cisco/VLAN_Layer2_Switch_Tutorial_Solution.pdf))|
 | [STP in action](https://claude.ai/artifact/1sLPx1tP4aVPffjfeYhaRd) |
-| [STP packet tracer Lab](cisco/CCNA_STP_Lab.html) (Example [Solution](cisco/CCNA_STP_Lab_Solution.pdf))|
 | [EtherChannel](https://claude.ai/artifact/AK2B1cAGkxBqcyc5WHverN) |
-| [EtherChannel Lab](cisco/etherchannel_lacp_lab.html) (Example [Solution](cisco/etherchannel_lacp_solution.pdf))|
 | [inter-VLAN routing](https://claude.ai/artifact/2SFKrtTjGzhcuMf6Na9vuG)|
-| [inter-Vlan Routing Lab](cisco/inter_vlan_lab.html) (Example [Solution](cisco/inter_vlan_solution.pdf))|
-| [Static Routing Lab](cisco/static_routing_tutorial.html) (Example [Solution](cisco/static_routing_solution.pdf))|
 | [Dynamic Routing Lab](https://claude.ai/artifact/QeP9hUSWJCiN1GV42aqjJX)|
 | [OSPF Routing Lab](https://claude.ai/artifact/XmaXWkNakdvZvK4DBauAxx)|
 | [Cisco EIGRP Routing Lab](https://claude.ai/artifact/PP37x2B8EVfVaHYQQNNzir)|
-| [Cisco Packet Tracer Lab for Dynamic Routing Protocols](cisco/dynamic_routing_tutorial.html) (Example [Solution](dynamic_routing_solution.pdf)|
 | [Hot Stand by Routing Protocol (HSRP) Lab](https://claude.ai/artifact/CTKNUSWTEiFbU4AothGrvn)| 
 | [IS-IS Routing Lab](https://claude.ai/artifact/TVYbgmCr7x3vbG4THprHJp)|
 | [IP general services](https://claude.ai/artifact/ErCmfs3Pf7qJKnuHxhbLU7)|
@@ -83,7 +77,14 @@ November 29 – December 3, 2026
 
 | PKT Lab |
 |:-------:|
-| [Cisco Packet Tracer 101](cisco/introLab.pkt) |
+| [Vlan in layer 2 Switch](cisco/VLAN_Layer2_Switch_Tutorial.html) (Example [Solution](cisco/VLAN_Layer2_Switch_Tutorial_Solution.pdf))|
+| [STP packet tracer Lab](cisco/CCNA_STP_Lab.html) (Example [Solution](cisco/CCNA_STP_Lab_Solution.pdf))|
+| [EtherChannel Lab](cisco/etherchannel_lacp_lab.html) (Example [Solution](cisco/etherchannel_lacp_solution.pdf))|
+| [inter-Vlan Routing Lab](cisco/inter_vlan_lab.html) (Example [Solution](cisco/inter_vlan_solution.pdf))|
+| [Static Routing Lab](cisco/static_routing_tutorial.html) (Example [Solution](cisco/static_routing_solution.pdf))|
+| [Cisco Packet Tracer Lab for Dynamic Routing Protocols](cisco/dynamic_routing_tutorial.html) (Example [Solution](dynamic_routing_solution.pdf)|
+
+
 
 
 
