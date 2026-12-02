@@ -66,6 +66,16 @@ November 29 – December 3, 2026
 | [inter-VLAN routing](https://claude.ai/artifact/2SFKrtTjGzhcuMf6Na9vuG)|
 | [inter-Vlan Routing Lab](cisco/inter_vlan_lab.html) (Example [Solution](cisco/inter_vlan_solution.pdf))|
 | [Static Routing Lab](cisco/static_routing_tutorial.html) (Example [Solution](cisco/static_routing_solution.pdf))|
+| [Dynamic Routing Lab](https://claude.ai/artifact/QeP9hUSWJCiN1GV42aqjJX)|
+| [OSPF Routing Lab](https://claude.ai/artifact/XmaXWkNakdvZvK4DBauAxx)|
+| [Cisco EIGRP Routing Lab](https://claude.ai/artifact/PP37x2B8EVfVaHYQQNNzir)|
+| [Cisco Packet Tracer Lab for Dynamic Routing Protocols](cisco/dynamic_routing_tutorial.html) (Example [Solution](dynamic_routing_solution.pdf)|
+| [Hot Stand by Routing Protocol (HSRP) Lab](https://claude.ai/artifact/CTKNUSWTEiFbU4AothGrvn)| 
+| [IS-IS Routing Lab](https://claude.ai/artifact/TVYbgmCr7x3vbG4THprHJp)|
+| [IP general services](https://claude.ai/artifact/ErCmfs3Pf7qJKnuHxhbLU7)|
+| [NAT & PAT](https://claude.ai/artifact/YbocRj6aVEXrsoMqgSQUQ8)|
+| [IPv6 quick Lab](https://claude.ai/artifact/E7U2kx1BxJiVzQGERXsdWU)|
+| [ACL Lab](https://claude.ai/artifact/KDuXBKGZ4zTtByCpADVLK6)|
 
 ---
 
