@@ -28,6 +28,10 @@ November 29 – December 3, 2026
 
 [Cisco IOS Command CheatSheet](cisco/ccna_cheatSheet.pdf)
 
+[Course Evaluation](https://forms.gle/7aKh64oXKEs42jkx5)
+
+[Course Exam](https://forms.gle/74krsusn6zEfX6Jx5)
+
 ---
 
 # Daily Schedule
