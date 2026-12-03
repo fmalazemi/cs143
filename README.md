@@ -74,6 +74,7 @@ November 29 – December 3, 2026
 | [NAT & PAT](https://claude.ai/artifact/YbocRj6aVEXrsoMqgSQUQ8)|
 | [IPv6 quick Lab](https://claude.ai/artifact/E7U2kx1BxJiVzQGERXsdWU)|
 | [ACL Lab](https://claude.ai/artifact/KDuXBKGZ4zTtByCpADVLK6)|
+| [Network Architecture Lab](https://claude.ai/artifact/G3rfriQxE693vUgnGeAKwQ) |
 
 ---
 
