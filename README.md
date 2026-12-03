@@ -28,9 +28,9 @@ November 29 – December 3, 2026
 
 [Cisco IOS Command CheatSheet](cisco/ccna_cheatSheet.pdf)
 
-[Course Evaluation](!https://forms.gle/7aKh64oXKEs42jkx5)
+<!-- [Course Evaluation](https://forms.gle/7aKh64oXKEs42jkx5) -->
 
-[Course Exam](!https://forms.gle/74krsusn6zEfX6Jx5)
+<!-- [Course Exam](https://forms.gle/74krsusn6zEfX6Jx5) -->
 
 ---
 
@@ -89,6 +89,9 @@ November 29 – December 3, 2026
 | [Static Routing Lab](cisco/static_routing_tutorial.html) (Example [Solution](cisco/static_routing_solution.pdf))|
 | [Dynamic Routing Protocols Lab](cisco/dynamic_routing_tutorial.html) (Example [Solution](cisco/dynamic_routing_solution.pdf))|
 | [HSRP Lab](cisco/hsrp_tutorial.html) (Example [Solution](cisco/hsrp_solution.pdf))|
+| [IPv6 Lab](cisco/ipv6_lab.html) (Example [Solution](cisco/ipv6_solution.pdf))|
+| [ACL and Network Security Lab](cisco/ccna_acl_security_lab.html) (Example [Solution](ccna_acl_security_solution.pdf))|
+
 
 
 
